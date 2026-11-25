@@ -28,6 +28,24 @@
   networking.extraHosts = ''
     192.168.1.69 tower.local
     192.168.1.195 homeassistant.local
+
+    # >>> POL / PLAYONLINE LOGIN BROKEN? DELETE THE LINE BELOW AND REBUILD. <<<
+    #
+    # This is the single most likely cause. It hijacks PlayOnline's login
+    # server to 127.0.0.1 on purpose, so NOTHING can log in to POL except
+    # ~/.local/bin/ffxi-login. Launching POL or Windower directly WILL fail,
+    # and it will not be obvious why.
+    #
+    #   fix:  delete this line  ->  sudo nixos-rebuild switch
+    #
+    # Why it exists: ffxi-login.exe (Lumoria prefix, ~/windower/) runs a
+    # one-shot local proxy on :51304 that answers POL's /pml/main/index.pml
+    # with a stub page whose `gameto:1` timer presses Play automatically.
+    # Without this redirect that proxy is never reached and auto-login stops
+    # at the crystal, waiting for a manual click. Wine resolves DNS through
+    # glibc, so the entry has to be here on the host -- the prefix's own
+    # hosts file is ignored (ffxi-login.exe says as much when it detects Wine).
+    127.0.0.1 wh000.pol.com
   '';
 
 }

@@ -28,6 +28,7 @@ Each `.nix` file is a self-contained NixOS module imported by `configuration.nix
 - `cleanup.nix` — Nix GC/optimise, auto-upgrade, fstrim, smartd, fwupd, temp logging
 - `virtualisation.nix` — libvirtd + virt-manager
 - `streamdeck.nix` — streamdeck-ui and its user service
+- `flatpak.nix` — Flatpak runtime (for Lumoria). Remotes/apps are imperative `--user` installs, not declarative
 - Other: `certs.nix`, `controllers.nix`, `fonts.nix`, `keyring.nix`, `nautilus.nix`, `opensnitch.nix`, `yubikey.nix`
 - `dictation.nix` — **not imported.** nerd-dictation + vosk, parked; the `fetchurl` points at
   `master` so its hash will break on the next upstream commit. Pin a commit before wiring it in.

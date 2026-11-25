@@ -15,6 +15,7 @@ bat
 bmon
 bottles
 btop
+claude-code
 discord
 dig
 element-desktop
