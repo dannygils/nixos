@@ -26,6 +26,7 @@ ffmpeg
 ffmpegthumbnailer
 file
 gdal
+gh
 git
 gnome-text-editor
 graphicsmagick
