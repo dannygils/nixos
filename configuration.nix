@@ -19,6 +19,7 @@
     ./printing.nix
     ./nautilus.nix
     ./networking.nix
+    ./nix-ld.nix
     ./nvidia.nix
     ./opensnitch.nix
     ./packages.nix
