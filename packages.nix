@@ -18,7 +18,6 @@ btop
 claude-code
 discord
 dig
-element-desktop
 eza
 f3d
 fastfetch
