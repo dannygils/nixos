@@ -73,12 +73,10 @@ uv
 vim
 vlc
 vscode
-warp-terminal
 wget
 wineWow64Packages.stable   # pkgs.wine is 32-bit only
 winetricks
 xarchiver
-zoom-us
   ];
 ############################
 # OBS Studio
