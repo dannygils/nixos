@@ -12,6 +12,7 @@
     # nerd-fonts.jetbrains-mono
 
     # UI fonts
+    inter              # waybar and mako
     source-sans        # supersedes source-sans-pro (same family, new name)
     roboto
     font-awesome
