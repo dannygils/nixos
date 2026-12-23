@@ -1,0 +1,10 @@
+[SddmGreeterTheme]
+Name=Leaves
+Description=Dark indigo glass, matching the waybar, wofi and mako themes
+Type=sddm-theme
+Version=1.0
+MainScript=Main.qml
+ConfigFile=theme.conf
+Theme-Id=leaves
+Theme-API=2.0
+QtVersion=6

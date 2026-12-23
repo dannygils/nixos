@@ -18,6 +18,7 @@ Each `.nix` file is a self-contained NixOS module imported by `configuration.nix
 - `docker.nix` — Podman (rootless), nvidia-container-toolkit for GPU passthrough
 - `packages.nix` — system-wide packages and OBS Studio config
 - `hyprland.nix` — SDDM, Hyprland, the `hyprland-session.target`, hyprlock/hypridle
+- `sddm-theme.nix` — login screen theme, built from `sddm-theme/` (see "Login screen")
 - `networking.nix` — hostname, NetworkManager, DNS, static hosts
 - `audio.nix` — PipeWire audio stack
 - `services.nix` — Avahi, gvfs, udisks2
@@ -45,6 +46,21 @@ exec-once = systemctl --user start hyprland-session.target
 
 Any user service that is `wantedBy = [ "graphical-session.target" ]` (streamdeck-ui, hypridle)
 depends on that line. Don't also `exec-once` those programs directly — you get two copies.
+
+## Login screen
+
+`sddm-theme/` is a small Qt 6 QML theme for SDDM, called `leaves`. It uses the same colours as
+`~/.config/waybar/style.css`. The wallpaper is copied from `~/Pictures/cat_leaves.png` at build
+time and is not in this repo; without it, the background is plain dark indigo.
+
+Preview it without logging out (in test mode the power buttons are hidden and signing in does nothing):
+
+```bash
+sddm-greeter-qt6 --test-mode --theme /run/current-system/sw/share/sddm/themes/leaves
+```
+
+QML errors go to the journal: `journalctl -b | grep sddm-greeter`. This is separate from the
+Super+L lock screen, which is hyprlock.
 
 ## Conventions
 

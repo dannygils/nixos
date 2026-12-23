@@ -24,6 +24,7 @@
     ./opensnitch.nix
     ./packages.nix
     ./programs.nix
+    ./sddm-theme.nix
     ./services.nix
     ./streamdeck.nix
     ./users.nix

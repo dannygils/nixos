@@ -76,6 +76,7 @@ vscode
 wget
 wineWow64Packages.stable   # pkgs.wine is 32-bit only
 winetricks
+wl-clipboard
 xarchiver
   ];
 ############################
