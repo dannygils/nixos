@@ -15,7 +15,6 @@
       "wheel"           # Sudo access
       "dialout"         # Serial devices (/dev/ttyUSB*, /dev/neato)
       "kvm"             # Android emulator / QEMU acceleration
-      "libvirtd"        # virt-manager / libvirt
     ];
   };
 }
