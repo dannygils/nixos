@@ -14,6 +14,7 @@
     ./flatpak.nix
     ./fonts.nix
     ./hardware-configuration.nix
+    ./homeassistant.nix
     ./hyprland.nix
     ./keyring.nix
     ./printing.nix
